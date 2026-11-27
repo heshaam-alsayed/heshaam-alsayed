@@ -4,10 +4,12 @@
 
 **MERN-Stack Developer — React.js · Next.js · Node.js**
 
-📍 El-Sharqia, Egypt · ✉️ [heshamelsauied@gmail.com](mailto:heshamelsauied@gmail.com) · ☎️ 01092045221 · 💻 [GitHub](https://github.com/heshaam-alsayed) · 📄 [Download CV](https://drive.google.com/file/d/1FaLqnlGRvC6yDg7ANtcEWezggHFl3Cz8/view?usp=drive_link)
+📍 **Based in El-Sharqia, Egypt**
 
-![GitHub followers](https://img.shields.io/github/followers/heshaam-alsayed?label=followers&style=for-the-badge&logo=github&color=2f81f7)
-![GitHub repos](https://img.shields.io/github/repos/heshaam-alsayed?label=public%20repos&style=for-the-badge&color=2ea043)
+<a href="mailto:heshamelsauied@gmail.com"><img src="https://img.shields.io/badge/Email-heshamelsauied%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="tel:01092045221"><img src="https://img.shields.io/badge/Phone-01092045221-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" /></a>
+<a href="https://github.com/heshaam-alsayed"><img src="https://img.shields.io/badge/GitHub-heshaam--alsayed-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://drive.google.com/file/d/1FaLqnlGRvC6yDg7ANtcEWezggHFl3Cz8/view?usp=drive_link"><img src="https://img.shields.io/badge/View-CV-2EA043?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV" /></a>
 
 </div>
 
