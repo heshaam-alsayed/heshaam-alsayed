@@ -2,7 +2,7 @@
 
 # Hisham Al-Sayed Gomaa
 
-**Front-End Developer — React.js · Next.js · TypeScript**
+**MERN-Stack Developer — React.js · Next.js · Node.js**
 
 📍 El-Sharqia, Egypt · ✉️ [heshamelsauied@gmail.com](mailto:heshamelsauied@gmail.com) · ☎️ 01092045221 · 💻 [GitHub](https://github.com/heshaam-alsayed) · 📄 [Download CV](https://drive.google.com/file/d/1FaLqnlGRvC6yDg7ANtcEWezggHFl3Cz8/view?usp=drive_link)
 
@@ -15,9 +15,9 @@
 
 ## Professional summary
 
-Front-End Developer with hands-on experience building responsive and scalable web applications using **Next.js, React.js, and TypeScript**. Experienced in creating reusable UI components with Tailwind CSS, turning UI/UX designs into pixel-accurate interfaces, and integrating REST APIs with authentication and asynchronous operations.
+MERN Stack Developer with hands-on experience building responsive, scalable web applications using **React.js, Next.js, Node.js, Express.js, and MongoDB**. Experienced in developing reusable frontend components, designing and integrating RESTful APIs, implementing secure authentication and role-based authorization, and managing application state.
 
-Strong problem-solving and debugging skills, with a focus on performance optimization, responsive design, clean architecture, and maintainable code. Familiar with Git/GitHub workflows, code reviews, and AI-assisted development tools.
+Skilled in building full-stack features across frontend and backend, with a strong focus on clean architecture, maintainable code, performance optimization, and reliable user experiences.
 
 ---
 
