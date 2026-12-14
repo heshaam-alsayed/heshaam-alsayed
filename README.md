@@ -8,7 +8,7 @@
 
 <a href="mailto:heshamelsauied@gmail.com"><img src="https://img.shields.io/badge/Email-heshamelsauied%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="tel:01092045221"><img src="https://img.shields.io/badge/Phone-01092045221-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" /></a>
-<a href="https://github.com/heshaam-alsayed"><img src="https://img.shields.io/badge/GitHub-heshaam--alsayed-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/hesham-al-sayed/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://drive.google.com/file/d/1FaLqnlGRvC6yDg7ANtcEWezggHFl3Cz8/view?usp=drive_link"><img src="https://img.shields.io/badge/View-CV-2EA043?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV" /></a>
 
 </div>
